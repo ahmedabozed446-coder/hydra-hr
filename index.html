@@ -3,6 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2f5961">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Hydra HR">
+<meta name="description" content="بوابة شؤون الموظفين – مستوصف هيدرا">
+<meta property="og:type" content="website">
+<meta property="og:title" content="بوابة موظفي مستوصف هيدرا">
+<meta property="og:description" content="رواتبك وإجازاتك وبياناتك في مكان واحد – Hydra Polyclinic">
+<meta property="og:image" content="https://ahmedabozed446-coder.github.io/hydra-hr/og.jpg">
+<meta property="og:url" content="https://ahmedabozed446-coder.github.io/hydra-hr/">
 <title>نظام شؤون موظفي مستوصف هيدرا</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;700&display=swap">
 <style id="css">
@@ -181,6 +191,11 @@ ul{margin:4px 0;padding-inline-start:20px}
 .hdr-logo{flex:none;background:#fff;border-radius:10px;padding:3px 6px;display:grid;place-items:center;height:44px}
 .hdr-logo img{height:38px;width:auto;display:block}
 .auth-top{display:flex;justify-content:flex-end}
+.brand-load{display:flex;flex-direction:column;align-items:center;gap:14px;padding:60px 16px;color:var(--muted)}
+.brand-load img{height:90px;width:auto;animation:bl 1.6s ease-in-out infinite;background:#fff;border-radius:14px;padding:8px 14px}
+@keyframes bl{0%,100%{opacity:.55;transform:scale(.98)}50%{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.brand-load img{animation:none}}
+.auth-foot{margin-top:14px;padding-top:10px;border-top:1px solid var(--line);text-align:center;font-size:11px;color:var(--muted)}
 .auth-logo{display:block;height:110px;width:auto;margin:0 auto 4px}
 @media (max-width:600px){.hdr-logo{height:38px}.hdr-logo img{height:32px}.auth-logo{height:90px}}
 .empty{color:var(--muted);padding:14px;text-align:center}
@@ -232,6 +247,7 @@ ul{margin:4px 0;padding-inline-start:20px}
     </form>
     <button class="link-btn" id="forgotBtn" type="button" hidden>نسيت كلمة المرور؟ أرسل رابط إعادة التعيين</button>
     <p class="sub" id="staffHelp">نسيت الرقم السري؟ اطلب من الإدارة رقماً جديداً.</p>
+    <div class="auth-foot">Hydra Polyclinic · مستوصف هيدرا – الكويت</div>
   </div>
 </section>
 <header id="shellmark" class="hidden">
@@ -1111,12 +1127,13 @@ async function printDoc(title, inner) {
   if (!io.dl) { io.note = 'التنزيل غير متاح في هذا العرض.'; return render(); }
   const en = ENG();
   const html = `<!DOCTYPE html><html lang="${en ? 'en' : 'ar'}" dir="${en ? 'ltr' : 'rtl'}"><head><meta charset="utf-8"><title>${esc(title)}</title><style>
-  body{font-family:Tahoma,Arial,sans-serif;color:#111;margin:24px;font-size:13px}h1{font-size:18px;margin:0 0 4px}h2{font-size:14px;margin:18px 0 6px;color:#0f4c5c}
-  .hd{display:flex;justify-content:space-between;align-items:center;gap:14px;border-bottom:2px solid #5c462d;padding-bottom:8px;margin-bottom:12px}.hd .lg{display:flex;align-items:center;gap:12px}.hd img{height:70px;width:auto}table{border-collapse:collapse;width:100%;margin:6px 0}
-  td,th{border:1px solid #bbb;padding:5px 8px;text-align:${en ? 'left' : 'right'}}th{background:#e3f1f3}.n{text-align:${en ? 'right' : 'left'};direction:ltr}.tot td{font-weight:bold;background:#f2f5f6}
-  .sig{display:flex;gap:24px;margin-top:40px}.sig div{flex:1;border-top:1px solid #333;padding-top:6px;text-align:center}.muted{color:#666;font-size:11px}
+  body{font-family:Tahoma,Arial,sans-serif;color:#111;margin:24px;font-size:13px}h1{font-size:18px;margin:0 0 4px}h2{font-size:14px;margin:18px 0 6px;color:#2f5961;border-inline-start:3px solid #c8a77c;padding-inline-start:8px}
+  .hd{display:flex;justify-content:space-between;align-items:center;gap:14px;border-bottom:2px solid #c8a77c;padding-bottom:8px;margin-bottom:12px}.hd .lg{display:flex;align-items:center;gap:12px}.hd img{height:70px;width:auto}table{border-collapse:collapse;width:100%;margin:6px 0}
+  td,th{border:1px solid #bbb;padding:5px 8px;text-align:${en ? 'left' : 'right'}}th{background:#e3eef0;color:#2f5961}.n{text-align:${en ? 'right' : 'left'};direction:ltr}.tot td{font-weight:bold;background:#f2f5f6}
+  .sig{display:flex;gap:24px;margin-top:40px}.sig div{flex:1;border-top:1px solid #333;padding-top:6px;text-align:center}.muted{color:#666;font-size:11px}.wm{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;z-index:-1}.wm img{width:60%;max-width:520px;opacity:.06}.ft{position:fixed;bottom:0;left:0;right:0;text-align:center;font-size:10px;color:#2f5961;border-top:1px solid #c8a77c;padding:4px 0;background:#fff}body{padding-bottom:30px}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   @media print{body{margin:10mm}button{display:none}}</style></head><body>
   <div class="hd"><div class="lg">${LOGO_SRC() ? `<img src="${LOGO_SRC()}" alt="">` : ''}<div><h1>${esc(S.clinic || 'العيادة')}</h1><div class="muted">${esc(title)}</div></div></div><div class="muted">${L('تاريخ الطباعة')}: ${dt(today)}</div></div>
+  ${LOGO_SRC() ? `<div class="wm"><img src="${LOGO_SRC()}" alt=""></div>` : ''}<div class="ft">${esc(S.clinic || '')} · مستوصف هيدرا – الكويت</div>
   ${inner}<p class="muted">${L('مستخرج من نظام شؤون الموظفين.')} <button onclick="print()">${L('طباعة')}</button></p><script>setTimeout(function(){try{print()}catch(e){}},400)<\/script></body></html>`;
   try { await io.dl.save({filename: title.replace(/[\\/:*?"<>|]/g, '-') + '.html', data: html}); io.note = 'تم تجهيز الملف: افتحه واطبعه أو احفظه PDF.'; }
   catch (e) { io.note = e && e.code === 'declined' ? 'تم إلغاء التنزيل.' : 'تعذر تجهيز ملف الطباعة.'; }
@@ -1660,7 +1677,7 @@ function render() {
     const badge = k === 'approvals' ? pendingCount() : k === 'docs' ? D.docs.filter(d => ['منتهي', 'ينتهي قريباً'].includes(docState(d).s)).length : 0;
     return `<a href="#${k}"${k === v ? ' aria-current="page"' : ''}>${l}${badge ? ` <span class="cnt-b">${badge}</span>` : ''}</a>`; }).join('');
   let html;
-  if (io.mode === 'loading') html = `<p class="empty">${esc(io.msg)}</p>`;
+  if (io.mode === 'loading') html = `<div class="brand-load">${LOGO_SRC() ? `<img src="${LOGO_SRC()}" alt="">` : ''}<span>${esc(io.msg)}</span></div>`;
   else if (!full) html = SUM ? RS[v]() : `<div class="panel"><p class="empty">${esc(io.msg)}</p></div>`;
   else if (v === 'data' || v === 'admin' || v === 'audit') html = R[v]();
   else if (!D.emps.length) html = `<div class="panel"><p class="empty">لا توجد بيانات بعد. ${may('import') ? 'افتح <a href="#data" style="color:var(--accent)">Excel والنسخ</a> وارفع ملف النظام.' : 'اطلب من المدير رفع ملف النظام.'}</p></div>`;
@@ -2207,7 +2224,7 @@ function svcText(hire) {
 const pDocState = d => { if (!d.exp) return {s: 'غير مسجل', left: null}; const left = Math.round((day(d.exp) - day(today)) / 864e5);
   return {s: left < 0 ? 'منتهي' : left <= (PORTAL.d.alert || 60) ? 'ينتهي قريباً' : 'ساري', left}; };
 function pNotReady() {
-  if (!PORTAL.ready) return `<p class="empty">${L('جاري تحميل ملفك…')}</p>`;
+  if (!PORTAL.ready) return `<div class="brand-load">${LOGO_SRC() ? `<img src="${LOGO_SRC()}" alt="">` : ''}<span>${L('جاري تحميل ملفك…')}</span></div>`;
   if (PORTAL.err) return `<div class="panel"><p class="msg warn">${L('تعذر تحميل ملفك. تحقق من الاتصال، أو تواصل مع الإدارة.')}</p></div>`;
   return `<div class="panel"><p class="empty">${L('ملفك لم يُجهّز بعد. تواصل مع إدارة العيادة.')}</p></div>`;
 }
