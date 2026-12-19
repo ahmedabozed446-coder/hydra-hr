@@ -207,7 +207,12 @@ ul{margin:4px 0;padding-inline-start:20px}
 .sync-pill.off i{background:#f87171}
 .btn-out{font:inherit;font-size:12px;font-weight:700;padding:4px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:transparent;color:var(--head-ink);cursor:pointer}
 .btn-out:hover{background:rgba(255,255,255,.15)}
-#authScreen{min-height:100vh;display:none;align-items:center;justify-content:center;padding:20px;background:var(--bg)}
+#authScreen{min-height:100vh;display:none;align-items:center;justify-content:center;padding:20px;background:var(--bg);position:relative;overflow:hidden}
+.auth-wm{position:absolute;inset-inline-end:-3%;bottom:4%;width:min(56vw,760px);height:auto;opacity:.07;filter:grayscale(1);pointer-events:none;user-select:none;z-index:0}
+#authScreen .auth-card{position:relative;z-index:1}
+@media (max-width:700px){.auth-wm{width:96vw;inset-inline-end:2vw;bottom:1.5%;opacity:.06}}
+:root[data-theme="dark"] .auth-wm{opacity:.05;filter:grayscale(1) invert(1)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .auth-wm{opacity:.05;filter:grayscale(1) invert(1)}}
 #authScreen.show{display:flex}
 .auth-card{width:min(420px,100%);background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--head);border-radius:12px;padding:24px 22px;box-shadow:0 12px 36px rgba(0,0,0,.08);display:flex;flex-direction:column;gap:14px}
 .auth-card h1{color:var(--head);font-size:21px;margin:0}
@@ -228,6 +233,7 @@ ul{margin:4px 0;padding-inline-start:20px}
 </head>
 <body>
 <section id="authScreen" class="show" aria-label="تسجيل الدخول">
+  <img class="auth-wm" id="authWm" alt="" aria-hidden="true">
   <div class="auth-card">
     <div>
       <div class="auth-top"><button type="button" id="authLang" class="lang-btn">English</button></div>
@@ -2474,5 +2480,6 @@ function wrapDb(db) {
 })();
 
 </script>
+<script>try{var w=document.getElementById("authWm"),l=document.querySelector(".auth-logo");if(w&&l)w.src=l.src;}catch(e){}</script>
 </body>
 </html>
