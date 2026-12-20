@@ -1,0 +1,4 @@
+// يخلي الموقع قابل للتثبيت كتطبيق. مفيش تخزين مؤقت، فأي تحديث على GitHub يظهر على طول.
+self.addEventListener('install', function () { self.skipWaiting(); });
+self.addEventListener('activate', function (e) { e.waitUntil(self.clients.claim()); });
+self.addEventListener('fetch', function () { /* الطلبات بتروح للشبكة عادي */ });
